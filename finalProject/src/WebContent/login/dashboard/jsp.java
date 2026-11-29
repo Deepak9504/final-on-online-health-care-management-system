@@ -1,5 +1,4 @@
 package WebContent.login.dashboard;
-
 <h2>Book Appointment</h2>
 <form action="appointment" method="post">
 Email:<input name="email"><br>

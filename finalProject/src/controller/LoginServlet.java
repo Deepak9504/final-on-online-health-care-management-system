@@ -3,7 +3,6 @@ import dao.UserDAO;
 import javax.servlet.*;
 import javax.servlet.http.*;
 import java.io.*;
-
 public class LoginServlet extends HttpServlet {
     protected void doPost(HttpServletRequest r,HttpServletResponse s)
             throws IOException {

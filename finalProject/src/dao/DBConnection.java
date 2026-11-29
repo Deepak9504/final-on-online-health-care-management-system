@@ -1,7 +1,6 @@
 
 package dao;
 import java.sql.*;
-
 public class DBConnection {
     public static Connection getConnection() {
         try {

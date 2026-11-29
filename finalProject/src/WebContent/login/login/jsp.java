@@ -1,5 +1,4 @@
 package WebContent.login.login;
-
 <form action="login" method="post">
 Email:<input name="email"><br>
 Password:<input type="password" name="password"><br>

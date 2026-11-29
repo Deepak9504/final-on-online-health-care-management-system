@@ -1,7 +1,6 @@
 
 package dao;
 import java.sql.*;
-
 public class AppointmentDAO {
     public static void book(String p,String d,String date){
         try{

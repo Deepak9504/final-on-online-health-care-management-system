@@ -1,6 +1,5 @@
 package model;
 
-
 public class Appointment {
     private String patientEmail,doctor,date,status;
 

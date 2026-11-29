@@ -202,8 +202,8 @@ It can be further enhanced with advanced features in the future.
 
 ## 👨‍💻 Team Information
 - **Project Title:** Online Health Care Management System
-- **Team Name:** MediTrackers
-- **Section:** 14
+- **Team Name:** compile commander
+- **Section:** 35
 - **Submitted To:** GUVI Team
 
 ---
